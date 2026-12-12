@@ -11,7 +11,6 @@
 <div align="center">
   <a href="https://github.com/chisnhhh?tab=followers"><img src="https://img.shields.io/github/followers/chisnhhh?label=Followers&style=for-the-badge&color=22D3EE&labelColor=0D1117&logo=github" alt="followers"/></a>
   <a href="https://github.com/chisnhhh"><img src="https://img.shields.io/github/stars/chisnhhh?affiliations=OWNER&label=Stars&style=for-the-badge&color=A78BFA&labelColor=0D1117&logo=github" alt="stars"/></a>
-  <a href="https://github.com/chisnhhh?tab=repositories"><img src="https://img.shields.io/github/repos/chisnhhh?label=Repos&style=for-the-badge&color=F472B6&labelColor=0D1117&logo=github" alt="repos"/></a>
   <img src="https://komarev.com/ghpvc/?username=chisnhhh&style=for-the-badge&color=0D1117&label=Views" alt="views"/>
 </div>
 
