@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.svg" width="100%" alt="chisnhhh banner"/>
+  <img src="./assets/banner.png" width="100%" alt="chisnhhh banner"/>
 </div>
 
 <div align="center">
