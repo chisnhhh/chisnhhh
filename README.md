@@ -21,24 +21,16 @@
 
 ## About
 
-I'm a developer who likes the parts nobody wants to touch: the query that's too slow, the pipeline that fails at 3 AM, the service that only breaks under load. I care about **readable code**, **bounded loops**, and **things that fail loudly instead of silently**.
+<div align="center">
+  <img src="./assets/about-card.svg" width="100%" alt="chisnhhh profile card"/>
+</div>
 
-- **Currently building** — `something-that-ships`
-- **Learning** — **Rust**, **Kubernetes**, **distributed systems**
-- **Interested in** — compilers, observability, low-level performance
-- **Fun fact** — I read RFCs for fun and delete more code than I write
+I'm a developer who likes the parts nobody wants to touch: the query that's too slow, the pipeline that fails at 3&nbsp;AM, the service that only breaks under load. I care about **readable code**, **bounded loops**, and **systems that fail loudly instead of silently**.
 
-```yaml
-name:      chisnhhh
-role:      .NET Backend Engineer
-location:  Vietnam
-focus:     [ APIs, infra, tooling ]
-currently:
-  - shipping a payments service
-  - reading "Designing Data-Intensive Applications"
-  - rewriting a side project in Rust
-reach_me:  chisnhhh@users.noreply.github.com
-```
+- **Building** — payment flows and internal tooling that have to stay boring and stay up
+- **Learning** — **Rust**, **Kubernetes**, and the parts of distributed systems that bite at 3&nbsp;AM
+- **Into** — compilers, observability, low-level performance, clean diffs
+- **Off the clock** — reading RFCs for fun, deleting more code than I write
 
 <div align="center">
   <img src="./assets/divider.svg" width="100%" alt=""/>
