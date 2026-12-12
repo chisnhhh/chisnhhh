@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="140" viewBox="0 0 1200 140" fill="none" role="img" aria-label="footer waves">
+  <defs>
+    <linearGradient id="w1" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.22"/>
+      <stop offset="0.5" stop-color="#A78BFA" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#F472B6" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="w2" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.35"/>
+      <stop offset="0.5" stop-color="#A78BFA" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#F472B6" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+
+  <path fill="url(#w1)" d="M0 70 Q150 20 300 70 T600 70 T900 70 T1200 70 V140 H0 Z">
+    <animate attributeName="d"
+      dur="14s" repeatCount="indefinite"
+      values="M0 70 Q150 20 300 70 T600 70 T900 70 T1200 70 V140 H0 Z;
+              M0 70 Q150 120 300 70 T600 70 T900 70 T1200 70 V140 H0 Z;
+              M0 70 Q150 20 300 70 T600 70 T900 70 T1200 70 V140 H0 Z"/>
+  </path>
+
+  <path fill="url(#w2)" d="M0 96 Q150 56 300 96 T600 96 T900 96 T1200 96 V140 H0 Z">
+    <animate attributeName="d"
+      dur="10s" repeatCount="indefinite"
+      values="M0 96 Q150 56 300 96 T600 96 T900 96 T1200 96 V140 H0 Z;
+              M0 96 Q150 136 300 96 T600 96 T900 96 T1200 96 V140 H0 Z;
+              M0 96 Q150 56 300 96 T600 96 T900 96 T1200 96 V140 H0 Z"/>
+  </path>
+</svg>
